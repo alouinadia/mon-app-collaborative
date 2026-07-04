@@ -10,3 +10,11 @@ app.get('/', (req, res) => {
 app.listen(PORT, () => {
     console.log(`Serveur démarré avec succès sur le port ${PORT}`);
 });
+// Nouvelle route ajoutée pour tester le pipeline CI/CD
+app.get('/about', (req, res) => {
+    res.send('Cette application a été déployée automatiquement avec Jenkins et Docker ');
+});
+
+app.listen(PORT, () => {
+    console.log(`Serveur démarré avec succès sur le port ${PORT}`);
+});
